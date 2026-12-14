@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>École Privée Lumière d’Esprit — Maternelle &amp; Primaire | Gzenaya, Tanger</title>
+  <meta name="description" content="École Privée Lumière d’Esprit (مدرسة لومير ديسبري الخاصة) à Gzenaya, Tanger. Enseignement privé d'excellence en Maternelle et Primaire. Lot 962, Zone Industrielle Gzenaya A, Tanger." />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <a href="https://www.google.com/maps/search/962%C2%A0+zone+industrielle+gzenaya?entry=gmail&source=g" target="_blank" rel="noopener noreferrer" class="topbar-item">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="topbar_address">Lot 962, Zone Industrielle Gzenaya A, Tanger</span>
+        </a>
+        <span class="topbar-sep" aria-hidden="true">•</span>
+        <span class="topbar-item topbar-auth">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+          <span data-i18n="topbar_auth">Autorisation N° C.584.26</span>
+        </span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+212539395428" class="topbar-item" dir="ltr">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>05 39 39 54 28</span>
+        </a>
+        <span class="topbar-sep" aria-hidden="true">|</span>
+        <a href="tel:+212764409167" class="topbar-item" dir="ltr">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+          <span>07 64 40 91 67</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" aria-label="École Privée Lumière d'Esprit">
+        <div class="brand-logo-wrap">
+          <img src="assets/logo.jpg" alt="Logo École Privée Lumière d’Esprit" class="brand-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name" data-i18n="brand_name">Lumière d’Esprit</span>
+          <span class="brand-sub" data-i18n="brand_sub">Maternelle &amp; Primaire</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link" data-i18n="nav_home">Accueil</a>
+        <a href="#ecole" class="nav-link" data-i18n="nav_about">L’École</a>
+        <a href="#cycles" class="nav-link" data-i18n="nav_cycles">Cycles</a>
+        <a href="#pedagogie" class="nav-link" data-i18n="nav_pedagogy">Pédagogie</a>
+        <a href="#inscriptions" class="nav-link" data-i18n="nav_admissions">Inscriptions</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Changer de langue">
+          <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">عربي</button>
+        </div>
+        <a href="#inscriptions" class="btn btn-primary btn-sm hide-mobile" data-i18n="nav_cta">Pré-inscription</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <div class="brand">
+          <div class="brand-logo-wrap">
+            <img src="assets/logo.jpg" alt="Logo Lumière d'Esprit" class="brand-logo" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name" data-i18n="brand_name">Lumière d’Esprit</span>
+            <span class="brand-sub" data-i18n="brand_sub">Maternelle &amp; Primaire</span>
+          </div>
+        </div>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu">&times;</button>
+      </div>
+      <nav class="mobile-nav">
+        <a href="#accueil" class="mobile-nav-link" data-i18n="nav_home">Accueil</a>
+        <a href="#ecole" class="mobile-nav-link" data-i18n="nav_about">L’École</a>
+        <a href="#cycles" class="mobile-nav-link" data-i18n="nav_cycles">Cycles</a>
+        <a href="#pedagogie" class="mobile-nav-link" data-i18n="nav_pedagogy">Pédagogie</a>
+        <a href="#inscriptions" class="mobile-nav-link" data-i18n="nav_admissions">Inscriptions</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="#inscriptions" class="btn btn-primary btn-block" data-i18n="nav_cta">Pré-inscription</a>
+        <div class="mobile-phones">
+          <a href="tel:+212539395428" dir="ltr">Fixe : 05 39 39 54 28</a>
+          <a href="tel:+212764409167" dir="ltr">GSM : 07 64 40 91 67</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n="hero_eyebrow">École Privée Agréée • Gzenaya, Tanger</span>
+          </div>
+          <h1 class="hero-title" data-i18n="hero_title">
+            Éveiller la curiosité, <span class="text-gradient">éclairer l’avenir</span> de chaque enfant.
+          </h1>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Bienvenue à l’<strong>École Privée Lumière d’Esprit</strong>. Un cadre chaleureux, sécurisé et stimulant dédié à l’épanouissement et à la réussite scolaire de vos enfants, de la <strong>Maternelle</strong> au <strong>Primaire</strong>.
+          </p>
+          <div class="hero-cta">
+            <a href="#inscriptions" class="btn btn-primary btn-lg" data-i18n="hero_btn_primary">Demander une pré-inscription</a>
+            <a href="#cycles" class="btn btn-outline btn-lg" data-i18n="hero_btn_secondary">Découvrir nos cycles</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-value">3 – 11</span>
+              <span class="hero-meta-label" data-i18n="hero_stat_age">Ans (Maternelle &amp; Primaire)</span>
+            </div>
+            <div class="hero-meta-divider"></div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-value">FR • AR • EN</span>
+              <span class="hero-meta-label" data-i18n="hero_stat_lang">Ouverture trilingue</span>
+            </div>
+            <div class="hero-meta-divider"></div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-value">C.584.26</span>
+              <span class="hero-meta-label" data-i18n="hero_stat_auth">Autorisation officielle</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="assets/hero-campus.jpg" alt="Élèves heureux dans une classe lumineuse à l'École Privée Lumière d'Esprit à Tanger" class="hero-img" />
+            <div class="hero-float-badge hero-float-top">
+              <div class="float-icon float-icon-amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+              </div>
+              <div>
+                <strong data-i18n="hero_float_1_title">Pédagogie Active</strong>
+                <span data-i18n="hero_float_1_sub">Éveil &amp; Excellence</span>
+              </div>
+            </div>
+            <div class="hero-float-badge hero-float-bottom">
+              <div class="float-icon float-icon-blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+              </div>
+              <div>
+                <strong data-i18n="hero_float_2_title">Gzenaya, Tanger</strong>
+                <span data-i18n="hero_float_2_sub">Lot 962, Zone A</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillars Strip -->
+    <section class="pillars-strip">
+      <div class="container">
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon pillar-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 data-i18n="pillar_1_title">Classes à effectif réduit</h3>
+            <p data-i18n="pillar_1_desc">Un suivi attentif et personnalisé pour respecter le rythme de chaque élève.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon pillar-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 data-i18n="pillar_2_title">Enseignement Trilingue</h3>
+            <p data-i18n="pillar_2_desc">Immersion harmonieuse en Arabe, Français et Anglais dès la maternelle.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon pillar-navy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 data-i18n="pillar_3_title">Cadre Sécurisé &amp; Agréé</h3>
+            <p data-i18n="pillar_3_desc">Établissement autorisé (N° C.584.26), espaces propres, lumineux et surveillés.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon pillar-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 data-i18n="pillar_4_title">Bienveillance &amp; Valeurs</h3>
+            <p data-i18n="pillar_4_desc">Confiance en soi, respect, autonomie et plaisir d’apprendre au quotidien.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="ecole">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="emblem-showcase">
+            <div class="emblem-ring"></div>
+            <img src="assets/logo.jpg" alt="Emblème officiel de l'École Privée Lumière d'Esprit" class="emblem-img" />
+            <div class="emblem-caption">
+              <strong>مدرسة لومير ديسبري الخاصة</strong>
+              <span>École Privée Lumière d’Esprit</span>
+              <small data-i18n="about_auth_full">Autorisation N° C.584.26 — 30 octobre 2026</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag" data-i18n="about_tag">Notre Vision</span>
+          <h2 class="section-title" data-i18n="about_title">Une école à taille humaine où chaque enfant rayonne</h2>
+          <p class="section-lead" data-i18n="about_p1">
+            Implantée au cœur de <strong>Gzenaya à Tanger</strong>, l’<strong>École Privée Lumière d’Esprit</strong> accompagne les enfants dans leurs premières grandes découvertes scolaires, de la Maternelle au Primaire.
+          </p>
+          <p class="section-text" data-i18n="about_p2">
+            À l’image de notre emblème — un livre ouvert d’où s’élève un enfant rayonnant — notre projet éducatif place l’épanouissement intellectuel, émotionnel et social au centre de chaque journée. Nous combinons rigueur académique, pédagogies actives et étroite collaboration avec les familles.
+          </p>
+
+          <div class="values-list">
+            <div class="value-item">
+              <div class="value-check">✓</div>
+              <div>
+                <h4 data-i18n="val_1_title">Épanouissement &amp; Confiance</h4>
+                <p data-i18n="val_1_desc">Encourager la prise d’initiative, la créativité et l’expression orale dans un climat rassurant.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-check">✓</div>
+              <div>
+                <h4 data-i18n="val_2_title">Socle Académique Solide</h4>
+                <p data-i18n="val_2_desc">Des méthodes éprouvées en lecture, mathématiques, sciences et langues pour préparer sereinement la suite du parcours.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-check">✓</div>
+              <div>
+                <h4 data-i18n="val_3_title">Continuité Éducative Agréée</h4>
+                <p data-i18n="val_3_desc">Établissement officiellement autorisé (N° C.584.26 — Maternelle, Primaire et Collège), dédié aujourd’hui à l’excellence du préscolaire et du primaire.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Educational Cycles Section -->
+    <section class="section cycles-section" id="cycles">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag" data-i18n="cycles_tag">Nos Programmes</span>
+          <h2 class="section-title" data-i18n="cycles_title">Deux cycles d’excellence pour grandir sereinement</h2>
+          <p class="section-subtitle" data-i18n="cycles_subtitle">
+            De l’éveil sensoriel de la petite section jusqu’à la maîtrise des fondamentaux du primaire, chaque étape est pensée pour révéler le potentiel de votre enfant.
+          </p>
+        </div>
+
+        <div class="cycles-tabs" role="tablist" aria-label="Cycles scolaires">
+          <button type="button" class="cycle-tab active" role="tab" aria-selected="true" data-cycle="all" data-i18n="tab_all">Les deux cycles</button>
+          <button type="button" class="cycle-tab" role="tab" aria-selected="false" data-cycle="maternelle" data-i18n="tab_maternelle">Maternelle (3–5 ans)</button>
+          <button type="button" class="cycle-tab" role="tab" aria-selected="false" data-cycle="primaire" data-i18n="tab_primaire">Primaire (6–11 ans)</button>
+        </div>
+
+        <div class="cycles-grid" id="cyclesGrid">
+          <!-- Maternelle Card -->
+          <article class="cycle-card" data-cycle-card="maternelle">
+            <div class="cycle-media">
+              <img src="assets/maternelle.jpg" alt="Classe de Maternelle à l'École Privée Lumière d'Esprit" />
+              <span class="cycle-badge badge-amber" data-i18n="mat_badge">3 à 5 ans • PS • MS • GS</span>
+            </div>
+            <div class="cycle-body">
+              <h3 data-i18n="mat_title">Cycle Maternelle</h3>
+              <p class="cycle-intro" data-i18n="mat_intro">
+                Un cocon joyeux et stimulant où l’enfant apprend à aimer l’école, développe son autonomie et s’éveille au monde par le jeu et l’expérimentation.
+              </p>
+              <ul class="cycle-features">
+                <li data-i18n="mat_f1">Éveil sensoriel, psychomotricité et ateliers inspirés de la pédagogie Montessori</li>
+                <li data-i18n="mat_f2">Bain linguistique quotidien en Français, Arabe et initiation ludique à l’Anglais</li>
+                <li data-i18n="mat_f3">Préparation douce au graphisme, à la lecture et aux premières notions logiques</li>
+                <li data-i18n="mat_f4">Arts plastiques, comptines, théâtre, motricité fine et vie en collectivité</li>
+              </ul>
+              <a href="#inscriptions" class="cycle-link" data-select-cycle="Maternelle" data-i18n="mat_cta">Pré-inscrire en Maternelle →</a>
+            </div>
+          </article>
+
+          <!-- Primaire Card -->
+          <article class="cycle-card" data-cycle-card="primaire">
+            <div class="cycle-media">
+              <img src="assets/primaire.jpg" alt="Classe de Primaire à l'École Privée Lumière d'Esprit" />
+              <span class="cycle-badge badge-blue" data-i18n="pri_badge">6 à 11 ans • 1ère à 6ème année</span>
+            </div>
+            <div class="cycle-body">
+              <h3 data-i18n="pri_title">Cycle Primaire</h3>
+              <p class="cycle-intro" data-i18n="pri_intro">
+                Un parcours structuré qui consolide les apprentissages fondamentaux, cultive l’esprit critique et prépare avec assurance l’entrée au collège.
+              </p>
+              <ul class="cycle-features">
+                <li data-i18n="pri_f1">Maîtrise approfondie de la lecture, de l’expression écrite et des mathématiques</li>
+                <li data-i18n="pri_f2">Programme trilingue renforcé : Arabe, Français et Anglais communicatif</li>
+                <li data-i18n="pri_f3">Démarche scientifique, découverte du monde et initiation au numérique</li>
+                <li data-i18n="pri_f4">Suivi individualisé, méthodologie de travail et accompagnement vers la 6ème</li>
+              </ul>
+              <a href="#inscriptions" class="cycle-link" data-select-cycle="Primaire" data-i18n="pri_cta">Pré-inscrire en Primaire →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pedagogy & School Life -->
+    <section class="section pedagogy-section" id="pedagogie">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag" data-i18n="ped_tag">Pédagogie &amp; Vie Scolaire</span>
+          <h2 class="section-title" data-i18n="ped_title">Bien plus que des cours : un environnement complet</h2>
+          <p class="section-subtitle" data-i18n="ped_subtitle">
+            Des activités variées et des services pensés pour le confort des familles de Gzenaya et de Tanger.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card">
+            <div class="bento-icon">🗣️</div>
+            <h3 data-i18n="bento_1_title">Trilinguisme Vivant</h3>
+            <p data-i18n="bento_1_desc">Pratique orale quotidienne en Français, Arabe littéraire et Anglais à travers des ateliers interactifs, lectures et projets.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">🔬</div>
+            <h3 data-i18n="bento_2_title">Éveil Scientifique &amp; Logique</h3>
+            <p data-i18n="bento_2_desc">Expériences ludiques, calcul mental et initiation aux outils numériques pour développer la curiosité et l’esprit d’analyse.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">🎨</div>
+            <h3 data-i18n="bento_3_title">Arts, Culture &amp; Sport</h3>
+            <p data-i18n="bento_3_desc">Dessin, peinture, théâtre, musique, motricité et activités sportives pour un équilibre harmonieux entre corps et esprit.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">📚</div>
+            <h3 data-i18n="bento_4_title">Soutien &amp; Garde Encadrée</h3>
+            <p data-i18n="bento_4_desc">Aide aux devoirs, remédiation bienveillante et accueil adapté aux horaires des parents actifs de la zone de Gzenaya.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">🚌</div>
+            <h3 data-i18n="bento_5_title">Transport Scolaire</h3>
+            <p data-i18n="bento_5_desc">Service de transport encadré desservant Gzenaya et les quartiers environnants de Tanger en toute sécurité.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">🤝</div>
+            <h3 data-i18n="bento_6_title">Lien École – Famille</h3>
+            <p data-i18n="bento_6_desc">Échanges réguliers avec l’équipe pédagogique, rencontres parents-enseignants et suivi transparent des progrès.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admissions & Pre-registration -->
+    <section class="section admissions-section" id="inscriptions">
+      <div class="container admissions-grid">
+        <div class="admissions-info">
+          <span class="section-tag" data-i18n="adm_tag">Inscriptions Ouvertes</span>
+          <h2 class="section-title" data-i18n="adm_title">Rejoignez la famille Lumière d’Esprit</h2>
+          <p class="section-text" data-i18n="adm_desc">
+            Les pré-inscriptions pour les cycles <strong>Maternelle</strong> et <strong>Primaire</strong> sont ouvertes. Remplissez le formulaire pour réserver une visite de l’école ou obtenir un rendez-vous avec la direction.
+          </p>
+
+          <div class="steps-list">
+            <div class="step-item">
+              <div class="step-num">01</div>
+              <div>
+                <h4 data-i18n="step_1_title">Demande de contact ou visite</h4>
+                <p data-i18n="step_1_desc">Envoyez votre demande en ligne ou appelez-nous au 05 39 39 54 28 / 07 64 40 91 67.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">02</div>
+              <div>
+                <h4 data-i18n="step_2_title">Découverte de l’établissement</h4>
+                <p data-i18n="step_2_desc">Visitez nos classes à Gzenaya (Lot 962, Zone A) et échangez avec notre équipe pédagogique.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">03</div>
+              <div>
+                <h4 data-i18n="step_3_title">Finalisation de l’inscription</h4>
+                <p data-i18n="step_3_desc">Dépôt du dossier administratif et accueil personnalisé de votre enfant.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3 data-i18n="form_title">Formulaire de pré-inscription / visite</h3>
+          <p class="form-subtitle" data-i18n="form_subtitle">Nous vous répondons rapidement par téléphone ou WhatsApp.</p>
+
+          <form id="admissionForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="parentName" data-i18n="lbl_parent">Nom et prénom du parent *</label>
+                <input type="text" id="parentName" name="parentName" required placeholder="Ex. Nadia Benali" data-i18n-placeholder="ph_parent" />
+              </div>
+              <div class="form-group">
+                <label for="parentPhone" data-i18n="lbl_phone">Téléphone / WhatsApp *</label>
+                <input type="tel" id="parentPhone" name="parentPhone" required placeholder="06 XX XX XX XX" dir="ltr" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="childName" data-i18n="lbl_child">Prénom &amp; âge de l’enfant *</label>
+                <input type="text" id="childName" name="childName" required placeholder="Ex. Adam, 5 ans" data-i18n-placeholder="ph_child" />
+              </div>
+              <div class="form-group">
+                <label for="cycleSelect" data-i18n="lbl_cycle">Cycle souhaité *</label>
+                <select id="cycleSelect" name="cycleSelect" required>
+                  <option value="Maternelle" data-i18n="opt_maternelle">Maternelle (PS / MS / GS)</option>
+                  <option value="Primaire" data-i18n="opt_primaire">Primaire (1ère à 6ème année)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message" data-i18n="lbl_message">Message ou créneau souhaité pour une visite</label>
+              <textarea id="message" name="message" rows="3" placeholder="Indiquez vos questions ou le jour qui vous convient..." data-i18n-placeholder="ph_message"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-block" data-i18n="btn_submit">Envoyer ma demande</button>
+            </div>
+          </form>
+
+          <div class="form-success" id="formSuccess" hidden>
+            <div class="success-icon">✓</div>
+            <h4 data-i18n="success_title">Demande prête à être envoyée !</h4>
+            <p data-i18n="success_desc">Merci ! Pour une prise en charge immédiate, transmettez votre demande directement sur notre WhatsApp officiel ou appelez le secrétariat.</p>
+            <div class="success-actions">
+              <a href="#" id="whatsappSendBtn" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block" data-i18n="btn_whatsapp_send">Envoyer sur WhatsApp (07 64 40 91 67)</a>
+              <button type="button" class="btn btn-outline btn-block" id="resetFormBtn" data-i18n="btn_new_request">Faire une autre demande</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section">
+      <div class="container faq-container">
+        <div class="section-header text-center">
+          <span class="section-tag" data-i18n="faq_tag">Questions Fréquentes</span>
+          <h2 class="section-title" data-i18n="faq_title">Tout savoir avant votre visite</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq_q1">À partir de quel âge accueillez-vous les enfants en Maternelle ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a1">Notre cycle Maternelle accueille les enfants dès l’âge de 3 ans (Petite Section, Moyenne Section et Grande Section) dans des classes adaptées, sécurisées et encadrées par des éducatrices expérimentées.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq_q2">Quelles langues sont enseignées à l’École Privée Lumière d’Esprit ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a2">Nous proposons un programme trilingue équilibré combinant l’Arabe, le Français et l’Anglais dès la maternelle et tout au long du primaire.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq_q3">Où se situe exactement l’établissement à Tanger ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a3">L’école est située au Lot 962, Zone Industrielle Gzenaya A, Tanger (القطعة رقم 962، المنطقة الصناعية A اكزناية، طنجة), un emplacement facilement accessible pour les familles de Gzenaya et de Tanger.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq_q4">L’école dispose-t-elle d’une autorisation officielle ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq_a4">Oui, l’École Privée Lumière d’Esprit (مدرسة لومير ديسبري الخاصة) est un établissement officiellement agréé sous le numéro d’autorisation C.584.26 en date du 30 octobre 2026.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag" data-i18n="contact_tag">Contact &amp; Accès</span>
+          <h2 class="section-title" data-i18n="contact_title">Venez nous rencontrer à Gzenaya, Tanger</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-icon icon-blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="contact_addr_title">Adresse</h3>
+                <p class="contact-val">Lot 962, Zone Industrielle Gzenaya A, Tanger</p>
+                <p class="contact-val-ar" dir="rtl">القطعة رقم 962، المنطقة الصناعية A اكزناية، طنجة</p>
+                <a href="https://www.google.com/maps/search/962%C2%A0+zone+industrielle+gzenaya?entry=gmail&source=g" target="_blank" rel="noopener noreferrer" class="contact-action" data-i18n="contact_maps_btn">Ouvrir dans Google Maps →</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon icon-amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="contact_phone_title">Téléphones</h3>
+                <p class="contact-phone-row">
+                  <span data-i18n="contact_fixe">Fixe :</span>
+                  <a href="tel:+212539395428" dir="ltr"><strong>05 39 39 54 28</strong></a>
+                </p>
+                <p class="contact-phone-row">
+                  <span data-i18n="contact_mobile">Portable / WhatsApp :</span>
+                  <a href="tel:+212764409167" dir="ltr"><strong>07 64 40 91 67</strong></a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon icon-navy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="contact_hours_title">Horaires d’accueil</h3>
+                <p class="contact-val" data-i18n="contact_hours_week">Lundi – Vendredi : 08h00 – 17h30</p>
+                <p class="contact-val" data-i18n="contact_hours_sat">Samedi : 09h00 – 13h00</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              title="Localisation École Privée Lumière d'Esprit — Lot 962 Zone Industrielle Gzenaya A Tanger"
+              src="https://www.google.com/maps?q=962+zone+industrielle+gzenaya+tanger&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <div class="brand-logo-wrap footer-logo-wrap">
+            <img src="assets/logo.jpg" alt="Logo École Privée Lumière d'Esprit" class="brand-logo" />
+          </div>
+          <div>
+            <strong class="footer-school-fr">École Privée Lumière d’Esprit</strong>
+            <span class="footer-school-ar" dir="rtl">مدرسة لومير ديسبري الخاصة</span>
+          </div>
+        </div>
+        <p class="footer-desc" data-i18n="footer_desc">
+          Établissement d’enseignement privé — Maternelle &amp; Primaire. Un cadre lumineux et bienveillant au service de la réussite de chaque enfant à Gzenaya, Tanger.
+        </p>
+        <p class="footer-auth" data-i18n="footer_auth">N° d’autorisation : C.584.26 • 30 octobre 2026</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_links_title">Navigation</h4>
+        <ul>
+          <li><a href="#accueil" data-i18n="nav_home">Accueil</a></li>
+          <li><a href="#ecole" data-i18n="nav_about">L’École</a></li>
+          <li><a href="#cycles" data-i18n="nav_cycles">Cycles (Maternelle &amp; Primaire)</a></li>
+          <li><a href="#pedagogie" data-i18n="nav_pedagogy">Pédagogie</a></li>
+          <li><a href="#inscriptions" data-i18n="nav_admissions">Inscriptions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_contact_title">Coordonnées</h4>
+        <ul class="footer-contact-list">
+          <li><span data-i18n="topbar_address">Lot 962, Zone Industrielle Gzenaya A, Tanger</span></li>
+          <li dir="rtl">القطعة رقم 962، المنطقة الصناعية A اكزناية، طنجة</li>
+          <li><a href="tel:+212539395428" dir="ltr">Tél. Fixe : 05 39 39 54 28</a></li>
+          <li><a href="tel:+212764409167" dir="ltr">Portable : 07 64 40 91 67</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span data-i18n="footer_copy">© 2026 École Privée Lumière d’Esprit — Tous droits réservés.</span>
+        <span data-i18n="footer_levels">Maternelle • Primaire</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/212764409167?text=Bonjour%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20les%20inscriptions%20%C3%A0%20l%27%C3%89cole%20Priv%C3%A9e%20Lumi%C3%A8re%20d%27Esprit."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-fab"
+    aria-label="Contacter sur WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.71-1.76A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.7c-2.06 0-4.08-.56-5.84-1.61l-.42-.25-3.98 1.04 1.06-3.88-.27-.44A10.67 10.67 0 0 1 5.3 16c0-5.9 4.8-10.7 10.7-10.7S26.7 10.1 26.7 16 21.9 26.7 16 26.7zm5.87-8.02c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.61-1.91-1.8-2.23-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.56.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68 0 1.58 1.16 3.11 1.32 3.32.16.21 2.27 3.47 5.5 4.86.77.33 1.37.53 1.84.68.77.24 1.48.21 2.04.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.38z"/></svg>
+    <span data-i18n="fab_whatsapp">WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
